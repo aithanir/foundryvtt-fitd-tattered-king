@@ -12,8 +12,8 @@ importers:
         specifier: ^9.39.5
         version: 9.39.5
       '@foundryvtt/foundryvtt-cli':
-        specifier: ^3.0.4
-        version: 3.0.4
+        specifier: ^3.0.5
+        version: 3.0.5
       ajv:
         specifier: ^8.20.0
         version: 8.20.0
@@ -70,8 +70,8 @@ packages:
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@foundryvtt/foundryvtt-cli@3.0.4':
-    resolution: {integrity: sha512-FAYqdxiQ4PZpQx0SaqMM19v907fW5KvbJ9OnT9kS8I0jaVh+PXTAuCDkoV31KrzGJIaGKEjCXNxnoU7qiFMRQQ==}
+  '@foundryvtt/foundryvtt-cli@3.0.5':
+    resolution: {integrity: sha512-ZPu+z9aHtzAO1aTkZjwo7xwe8KcVw1+Gzn3AvF/jYP73MEii2o8AiLe4RvGyMkAvVXWSAMuYHiFpm6pbpgmTgw==}
     engines: {node: '>17.0.0'}
     hasBin: true
 
@@ -702,7 +702,7 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
-  '@foundryvtt/foundryvtt-cli@3.0.4':
+  '@foundryvtt/foundryvtt-cli@3.0.5':
     dependencies:
       chalk: 5.6.2
       classic-level: 3.0.0
