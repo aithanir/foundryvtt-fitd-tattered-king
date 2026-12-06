@@ -9,12 +9,14 @@ This repo contains multiple Foundry VTT v14 modules for a Forged in the Dark inv
 - `modules/fitd-ttk-competencies`: labels/adapters for custom competencies
 - `modules/fitd-ttk-playbooks`: playbook/class and ability compendium content
 - `modules/fitd-ttk-harm-cards`: harm card content and optional support
+- `modules/fitd-ttk-case-files`: functionality to support case files
 
 ## Supported stack
 
 - Foundry VTT v14
 - System: `blades-in-the-dark`
 - Optional/recommended: `bitd-alternate-sheets`
+- Optional/recommended: `investigation-board`
 - Optional/recommended for wrappers: `lib-wrapper`
 
 ## Architecture rule
